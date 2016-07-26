@@ -150,7 +150,7 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 
 | Element| Description |
 | -------|-------------|
-| timestamp | ... |
+| timestamp | timestamp of converting from iqrf to json |
 | nadr | node address |
 | per | peripheral id |
 | cmd | command id |
@@ -165,10 +165,20 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 [mid]/dpa/responses
 
 ### Structure
+{
+  "timestamp": "2016-07-26 20:53:54.734",
+  "nadr": 0,
+  "per": 5,
+  "cmd": 129,
+  "hwpid": 0,
+  "data": [7,0]
+}
 
-
-## Errors
-### Topic
-[mid]/dpa/responses
-
-### Structure
+| Element| Description |
+| -------|-------------|
+| timestamp | timestamp of converting from iqrf to json |
+| nadr | node address |
+| per | peripheral id |
+| cmd | command id |
+| hwpid | hardware profiles id |
+| data | user data (array) |

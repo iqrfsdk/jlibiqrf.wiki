@@ -122,13 +122,15 @@ All messages must be in standard json format. There is description for the possi
   "data": ["0", "1","2"]
 }
 
-| element| description |
-| -------|---------------------|
-| nadr	 |    node address |
-| per	 |    peripheral id |
-| cmd	 |    command id |
-| hwpid	 |    hardware profiles id |
-| data	 |    user data (array) |
+| Element| Description |
+| -------|-------------|
+| nadr | node address |
+| per | peripheral id |
+| cmd | command id |
+| hwpid | hardware profiles id |
+| data | user data (array) |
+
+The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to address 0x00.
 
 ## Confirmations
 ### Topic

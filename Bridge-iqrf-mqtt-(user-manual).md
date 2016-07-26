@@ -115,11 +115,11 @@ All messages must be in standard json format. There is description for the possi
 [mid]/dpa/requests
 ### Structure
 {
-  "nadr": "0",
-  "per": "5",
-  "cmd": "1",
-  "hwpid": "65356",
-  "data": ["0", "1","2"]
+  "nadr": 0,
+  "per": 5,
+  "cmd": 1,
+  "hwpid": 65356,
+  "data": [0,1,2]
 }
 
 | Element| Description |

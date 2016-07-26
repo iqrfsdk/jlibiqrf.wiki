@@ -50,8 +50,8 @@ ID representing the bridge on MQTT broker. With this client id it will be sent a
 Default value: randomly generated text
 #### Clean_session
 It is usable for setting whether the client and server should remember state across restarts and reconnects. In case that value is false it is applying:
--	Message delivery will be reliable meeting the specified QOS even if the client, server or connection are restarted. 
--	The server will treat a subscription as durable. 
+   Message delivery will be reliable meeting the specified QOS even if the client, server or connection are restarted. 
+   The server will treat a subscription as durable. 
 Default value: false
 #### Quite_mode
 If quite mode is true, it means, that logs from MQTT Communicator aren’t printed into console.

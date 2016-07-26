@@ -122,11 +122,12 @@ All messages must be in standard json format. There is description for the possi
   "data": ["0", "1","2"]
 }
 
-- nadr	     node address
-- per	     peripheral id
-- cmd	     command id
-- hwpid	     hardware profiles id
-- data	     user data (array)
+| -------|---------------------|
+| nadr	 |    node address|
+| per	 |    peripheral id|
+| cmd	 |    command id|
+| hwpid	 |    hardware profiles id|
+| data	 |    user data (array)|
 
 ## Confirmations
 ### Topic

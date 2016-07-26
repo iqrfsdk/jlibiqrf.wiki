@@ -9,8 +9,8 @@ Second possible way for use library is initializing of Bridge class with specifi
 Bridge initialization
 Class: com.microrisc.jlibiqrf.bridge.Bridge
 Json convertor
-Interface: com.microrisc.jlibiqrf.bridge.json.JsonConvertor
-Class: com.microrisc.jlibiqrf.bridge.json.SimpleJsonConvertor
+    Interface: com.microrisc.jlibiqrf.bridge.json.JsonConvertor
+    Class: com.microrisc.jlibiqrf.bridge.json.SimpleJsonConvertor
 Loading and saving of configuration from file
 Interface: com.microrisc.jlibiqrf.bridge.config.BridgeConfigurationLoader
 Class: com.microrisc.jlibiqrf.bridge.config.SimpleBridgeConfigurationLoader

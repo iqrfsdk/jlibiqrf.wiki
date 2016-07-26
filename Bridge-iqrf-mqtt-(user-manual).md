@@ -26,47 +26,61 @@ Second file is configuring the own bridge. There are mainly configuration items 
 ### IQRF_config_path
 This is the path for the JLibIQRF configuration file that contains details about used communication protocol.
 This parameter is mandatory.
+
 Default value: -
 ### Checking_interval
 Value in milliseconds that specifies how often should be checked if it’s need send some messages to MQTT broker.
+
 Default value: 1000 (ms > 1 s)
 ### JSON_convertor
 Json convertor is implementing how it will be parsed json into IQRF data and vice versa.
+
 Default value: com.microrisc.jlibiqrf.bridge.json.SimpleJsonConvertor
 ### MQTT_Config
 The item MQTT configuration is containing next configuration parameters intended for configuring MQTT communication.
 #### Protocol
 Protocol used for communication with MQTT broker.
+
 Default value: tcp
 #### Broker
 IP address or hostname of MQTT broker (without protocol or port – these parameters are configured separately).
 This parameter is mandatory.
+
 Default value: -
 #### Port
 Port used for communication with MQTT broker.
+
 Default value: 1883
 #### Client_id
 ID representing the bridge on MQTT broker. With this client id it will be sent and received all mqtt messages.
 Default value: randomly generated text
 #### Clean_session
 It is usable for setting whether the client and server should remember state across restarts and reconnects. In case that value is false it is applying:
-   Message delivery will be reliable meeting the specified QOS even if the client, server or connection are restarted. 
-   The server will treat a subscription as durable. 
+
+- Message delivery will be reliable meeting the specified QOS even if the client, server or connection are restarted.
+
+- The server will treat a subscription as durable. 
+
 Default value: false
 #### Quite_mode
 If quite mode is true, it means, that logs from MQTT Communicator aren’t printed into console.
+
 Default value: false
 #### SSL
 This parameter is configuring if should be used SSL for communication with MQTT broker.
+
 Default value: false
 #### Certificate_file_path
 File path to SSL certificate.
+
 Default value: -
 #### Username
 Username used for SSL authentication.
+
 Default value: -
 #### Password
 Password used for SSL authentication.
+
 Default value: -
 
 # IQRF network

@@ -107,3 +107,41 @@ In case, that module ID cannot be recognized, next topics names will be used:
 - unknown/dpa/requests
 - unknown/dpa/confirmations
 - unknown/dpa/responses
+
+# Messages format
+All messages must be in standard json format. There is description for the possible categories.
+## Requests
+### Topic
+[mid]/dpa/requests
+### Structure
+{
+  "nadr": "0",
+  "per": "5",
+  "cmd": "1",
+  "hwpid": "65356",
+  "data": ["0", "1","2"]
+}
+- nadr	node address
+- per	peripheral id
+- cmd	command id
+- hwpid	hardware profiles id
+- data	user data (array)
+
+## Confirmations
+### Topic
+[mid]/dpa/confirmations
+### Structure
+
+
+## Responses
+### Topic
+[mid]/dpa/responses
+
+### Structure
+
+
+## Errors
+### Topic
+[mid]/dpa/responses
+
+### Structure

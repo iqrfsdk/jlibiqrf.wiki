@@ -136,7 +136,29 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 ### Topic
 [mid]/dpa/confirmations
 ### Structure
+{
+  "timestamp": "2016-07-26 20:59:34.741",
+  "nadr": 1,
+  "per": 5,
+  "cmd": 1,
+  "hwpid": 65356,
+  "dpaValue": 0,
+  "hops": 0,
+  "timeslotLength": 3,
+  "hopsResponse": 0
+}
 
+| Element| Description |
+| -------|-------------|
+| timestamp | ... |
+| nadr | node address |
+| per | peripheral id |
+| cmd | command id |
+| hwpid | hardware profiles id |
+| dpaValue | DPA value, see DPA tech guide. |
+| hops | Count of hops used to deliver the DPA request to the addressed node. |
+| timeslotLength | Timeslot length used to deliver the DPA request to the addressed node. |
+| hopsResponse | Count of hops used to deliver the DPA response from the addressed node back to the coordinator. In the case of broadcast, this parameter is 0 as there is no response sent back to the coordinator. |
 
 ## Responses
 ### Topic

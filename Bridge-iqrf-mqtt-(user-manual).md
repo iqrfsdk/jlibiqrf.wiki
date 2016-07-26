@@ -97,3 +97,13 @@ Requests are listening on subscribed topics named over module ID followed with �
 It’s possible too, that module ID won’t be recognized (for e.g. in case, that isn’t DPA on module), it’s module ID replaced by simple string “unknown”.
 ## Finding module ID (MID)
 There are a lot of ways how to find MID, one is find it in IQRF IDE in IQMESH Network Manager after doing Discovery process. If you there can’t find MID, in successful cases is MID printed into console too, after is program started.
+## Topic name examples
+For example, if your module ID it's 12345678 your topic names will be:
+- 12345678/dpa/requests
+- 12345678/dpa/confirmations
+- 12345678/dpa/responses
+
+In case, that module ID cannot be recognized, next topics names will be used:
+- unknown/dpa/requests
+- unknown/dpa/confirmations
+- unknown/dpa/responses

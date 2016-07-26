@@ -7,14 +7,26 @@ Bridge library contains boot part, which enable run bridge as application with c
 Second possible way for use library is initializing of Bridge class with specified Configuration (from file or dynamic). Details about this way can be found in chapter Initialization of Bridge
 ##	Initialization of Bridge
 Bridge initialization
+
 Class: com.microrisc.jlibiqrf.bridge.Bridge
+
+
 Json convertor
-    Interface: com.microrisc.jlibiqrf.bridge.json.JsonConvertor
-    Class: com.microrisc.jlibiqrf.bridge.json.SimpleJsonConvertor
+
+Interface: com.microrisc.jlibiqrf.bridge.json.JsonConvertor
+
+Class: com.microrisc.jlibiqrf.bridge.json.SimpleJsonConvertor
+
+
 Loading and saving of configuration from file
+
 Interface: com.microrisc.jlibiqrf.bridge.config.BridgeConfigurationLoader
+
 Class: com.microrisc.jlibiqrf.bridge.config.SimpleBridgeConfigurationLoader
+
+
 Bridge configuration
+
 Class: com.microrisc.jlibiqrf.bridge.config.BridgeConfiguration
 
 # Configuration

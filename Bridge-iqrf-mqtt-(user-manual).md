@@ -4,6 +4,7 @@ Bridge-iqrf-mqtt allows communication between IQRF network and MQTT broker. In t
 Bridge library contains boot part, which enable run bridge as application with configuration in specified files. The format of configuration is described below. This example application can be executed via attached scripts, which can be edited by user preferences (like a configuration path).
 Second possible way for use library is initializing of Bridge class with specified Configuration (from file or dynamic). Details about this way can be found in chapter [Initialization of Bridge](#initialization-of-bridge)
 ## Initialization of Bridge
+If it's bridge used for user needs with own implementation, there are some basic details about classes and interfaces.
 ### Bridge initialization
 Class: com.microrisc.jlibiqrf.bridge.Bridge
 
@@ -21,10 +22,10 @@ Class: com.microrisc.jlibiqrf.bridge.config.SimpleBridgeConfigurationLoader
 Class: com.microrisc.jlibiqrf.bridge.config.BridgeConfiguration
 
 # Configuration
-Configuration is divided into two parts. First is configuration of communication protocol and second is configuration of own bridge. Both can be configured dynamically or in file. In case of dynamic configuration is best to see Javadoc documentation with reading about each configuration items below. In case of configuration in file read next chapter that is describing structure.
+Configuration is divided into two parts. First is configuration of communication protocol and second is configuration of own bridge. Both can be configured dynamically or in file. In case of dynamic configuration is best to see Javadoc documentation with reading about each configuration items [below](#configuration-items). In case of configuration in file read next chapter that is describing structure.
 ## Structure of configuration in file
 Both configurations are divided into two files, the first configuration file is based on configuration file JLibIQRF and his structure is depending on the used protocol. But usually there is only name of protocol and name of port used for communication, only when protocol support some next features, after can be configured there (e.g. Serial or UDP). In this case refer to JLibIQRF documentation please. The special item in this configuration file is “saving location”. This item is in fact only meta data and it’s useful if you load and after save configuration – over this item can be decided where should be saved this configuration.
-Second file is configuring the own bridge. There are mainly configuration items for MQTT protocol and details for converting data between IQRF and MQTT. Description if this item can be found in chapter Configuration items.
+Second file is configuring the own bridge. There are mainly configuration items for MQTT protocol and details for converting data between IQRF and MQTT. Description if this item can be found in chapter [Configuration items](#configuration-items).
 ## Bridge configuration items
 ### IQRF_config_path
 This is the path for the JLibIQRF configuration file that contains details about used communication protocol.

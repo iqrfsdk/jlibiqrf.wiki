@@ -3,7 +3,7 @@ Bridge-iqrf-mqtt allows communication between IQRF network and MQTT broker. In t
 # Introduction
 Bridge library contains boot part, which enable run bridge as application with configuration in specified files. The format of configuration is described below. This example application can be executed via attached scripts, which can be edited by user preferences (like a configuration path).
 Second possible way for use library is initializing of Bridge class with specified Configuration (from file or dynamic). Details about this way can be found in chapter [Initialization of Bridge](#Initialization-of-Bridge)
-##	Initialization of Bridge
+##	Initialization-of-Bridge
 ### Bridge initialization
 Class: com.microrisc.jlibiqrf.bridge.Bridge
 

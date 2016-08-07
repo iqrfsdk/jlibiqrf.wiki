@@ -118,7 +118,7 @@ All messages must be in standard json format. There is description for the possi
   "nadr": 0,
   "per": 5,
   "cmd": 1,
-  "hwpid": 65356,
+  "hwpid": 65535,
   "data": [0,1,2]
 }
 
@@ -141,7 +141,7 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
   "nadr": 1,
   "per": 5,
   "cmd": 1,
-  "hwpid": 65356,
+  "hwpid": 65535,
   "dpaValue": 0,
   "hops": 0,
   "timeslotLength": 3,
@@ -182,3 +182,16 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 | cmd | command id |
 | hwpid | hardware profiles id |
 | data | user data (array) |
+
+## Next examples
+There are next examples of requests:
+
+| Request | Description |
+| 
+{
+  "nadr": 0,
+  "per": 6,
+  "cmd": 1,
+  "hwpid": 65535,
+  "data": []
+} | Turn red LED on |

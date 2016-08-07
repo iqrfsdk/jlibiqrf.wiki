@@ -188,11 +188,9 @@ There are next examples of requests:
 
 | Request | Description |
 |---------|-------------|
-|{
-  "nadr": 0,
-  "per": 6,
-  "cmd": 1,
-  "hwpid": 65535,
-  "data": []
-} | Turn red LED on |
+|{ "nadr": 0, "per": 6, "cmd": 1, "hwpid": 65535, "data": []} | Turn red LED on |
+|{ "nadr": 0, "per": 6, "cmd": 0, "hwpid": 65535, "data": []} | Turn red LED off |
+|{ "nadr": 0, "per": 7, "cmd": 1, "hwpid": 65535, "data": []} | Turn green LED on |
+|{ "nadr": 0, "per": 7, "cmd": 0, "hwpid": 65535, "data": []} | Turn green LED off |
 
+> Note: For sending of test messages can be used for eg. [mqttfx](http://www.mqttfx.org/).

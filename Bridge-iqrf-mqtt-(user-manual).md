@@ -188,8 +188,7 @@ There are next examples of requests:
 
 | Request | Description |
 |---------|-------------|
-| 
-{
+|{
   "nadr": 0,
   "per": 6,
   "cmd": 1,

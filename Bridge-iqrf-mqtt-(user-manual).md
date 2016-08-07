@@ -187,6 +187,7 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 There are next examples of requests:
 
 | Request | Description |
+|---------|-------------|
 | 
 {
   "nadr": 0,
@@ -195,3 +196,4 @@ There are next examples of requests:
   "hwpid": 65535,
   "data": []
 } | Turn red LED on |
+

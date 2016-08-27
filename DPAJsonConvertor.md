@@ -1,4 +1,4 @@
-This page describes format of json data for SimpleJsonConvertor.
+This page describes format of json data for DPAJsonConvertor.
 
 # Requests
 ## Topic

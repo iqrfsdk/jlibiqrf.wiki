@@ -86,6 +86,10 @@ Default value: -
 Password used for SSL authentication.
 
 Default value: -
+#### Topic prefix
+Prefix in name of topic. This prefix is added before gateway. So in final name of topic is like ROOT/gateway...
+
+Default value: ""
 
 # IQRF network
 It’s recommend to use DPA on IQRF modules, but bridge with limited functions is working without it too. When DPA isn’t used, messages type isn’t recognized correctly, so the warning is logged and message is published into responses independent on content.

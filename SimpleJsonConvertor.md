@@ -1,5 +1,7 @@
 This page describes format of json data for SimpleJsonConvertor.
 
+Note: All json examples should be correct. The most important thing to update are descriptions.
+
 # Requests
 ## Topic
 Earlier: [mid]/dpa/requests
@@ -31,15 +33,11 @@ Earlier: [mid]/dpa/confirmations
 Now: gateway/[mac]/rx
 ## Structure
 {
-  "timestamp": "2016-07-26 20:59:34.741",
-  "nadr": 1,
-  "per": 5,
-  "cmd": 1,
-  "hwpid": 65535,
-  "dpaValue": 0,
-  "hops": 0,
-  "timeslotLength": 3,
-  "hopsResponse": 0
+   "time":"2016-09-06 22:09:46.259",
+   "timestamp":1473192586259,
+   "payload":"01.00.07.01.FF.FF.FF.00.01.03.01",
+   "mac":"00000000000000E0",
+   "size":11
 }
 
 | Element| Description |
@@ -61,12 +59,11 @@ Now: gateway/[mac]/rx
 
 ## Structure
 {
-  "timestamp": "2016-07-26 20:53:54.734",
-  "nadr": 0,
-  "per": 5,
-  "cmd": 129,
-  "hwpid": 0,
-  "data": [7,0]
+   "time":"2016-09-06 22:09:46.361",
+   "timestamp":1473192586361,
+   "payload":"01.00.07.81.0F.00.00.49",
+   "mac":"00000000000000E0",
+   "size":8
 }
 
 | Element| Description |

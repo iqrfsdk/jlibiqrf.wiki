@@ -1,4 +1,4 @@
-This page describes format of json data for SimpleJsonConvertor.
+This page describes format of json data for SimpleJsonConvertor. This convertor is very simple usable for as DPA communication as non-DPA communication.
 
 Note: All json examples should be correct. The most important thing to update are descriptions.
 

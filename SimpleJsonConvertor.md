@@ -4,17 +4,17 @@ Note: All json examples should be correct. The most important thing to update ar
 
 # Requests
 ## Topic
-Earlier: [mid]/dpa/requests
+Earlier: [mid]/dpa/requests  
 Now: gateway/[mac]/tx
 ## Structure
-{
-"phyPayload": "00.00.05.01.FF.FF.00.01.02",
-"dpa": true,
-"dpa-pn": 1,
-"size": 9,
-"mac": "74E50B186E8A",
-"time": "2016-06-10T14:04:53Z"
-}
+    {   
+        "phyPayload": "00.00.05.01.FF.FF.00.01.02",   
+        "dpa": true,   
+        "dpa-pn": 1,   
+        "size": 9,   
+        "mac": "74E50B186E8A",   
+        "time": "2016-06-10T14:04:53Z"   
+    }
 
 | Element| Description |
 | -------|-------------|
@@ -29,16 +29,16 @@ The message in example is request for writing 2 bytes (0x01, 0x02) into RAM to a
 
 # Confirmations = TODO update
 ## Topic
-Earlier: [mid]/dpa/confirmations
+Earlier: [mid]/dpa/confirmations  
 Now: gateway/[mac]/rx
 ## Structure
-{
-   "time":"2016-09-06 22:09:46.259",
-   "timestamp":1473192586259,
-   "payload":"01.00.07.01.FF.FF.FF.00.01.03.01",
-   "mac":"00000000000000E0",
-   "size":11
-}
+    {
+       "time":"2016-09-06 22:09:46.259",
+       "timestamp":1473192586259,
+       "payload":"01.00.07.01.FF.FF.FF.00.01.03.01",
+       "mac":"00000000000000E0",
+       "size":11
+    }
 
 | Element| Description |
 | -------|-------------|
@@ -54,17 +54,17 @@ Now: gateway/[mac]/rx
 
 # Responses = TODO update
 ## Topic
-Earlier: [mid]/dpa/responses
+Earlier: [mid]/dpa/responses  
 Now: gateway/[mac]/rx
 
 ## Structure
-{
-   "time":"2016-09-06 22:09:46.361",
-   "timestamp":1473192586361,
-   "payload":"01.00.07.81.0F.00.00.49",
-   "mac":"00000000000000E0",
-   "size":8
-}
+    {
+       "time":"2016-09-06 22:09:46.361",
+       "timestamp":1473192586361,
+       "payload":"01.00.07.81.0F.00.00.49",
+       "mac":"00000000000000E0",
+       "size":8
+    }
 
 | Element| Description |
 | -------|-------------|

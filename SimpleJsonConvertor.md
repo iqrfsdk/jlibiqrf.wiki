@@ -8,7 +8,7 @@ Earlier: [mid]/dpa/requests
 Now: gateway/[mac]/tx
 ## Structure
     {   
-        "phyPayload": "00.00.05.01.FF.FF.00.01.02",   
+        "payload": "00.00.05.01.FF.FF.00.01.02",   
         "dpa": true,   
         "dpa-pn": 1,   
         "size": 9,   
@@ -80,7 +80,7 @@ There are next examples of requests:
 
 | Request | Description |
 |---------|-------------|
-|{"phyPayload": "00.00.06.01.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"}| Turn red LED on |
-|{"phyPayload": "00.00.06.00.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn red LED off |
-|{"phyPayload": "00.00.07.01.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn green LED on |
-|{"phyPayload": "00.00.07.00.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn green LED off |
+|{"payload": "00.00.06.01.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"}| Turn red LED on |
+|{"payload": "00.00.06.00.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn red LED off |
+|{"payload": "00.00.07.01.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn green LED on |
+|{"payload": "00.00.07.00.FF.FF","dpa": true,"dpa-pn": 1,"size": 6,"mac": "74E50B186E8A","time": "2016-06-10T14:04:53Z"} | Turn green LED off |
